@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
     <head>
         <title>Jug Bug</title>
         <meta charset="UTF-8">
-        <meta name="description" content="I dont know">
+        <meta name="description" content="Games, apps, and web experiments by Ziwara.">
         <meta name="author" content="Ziwara">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="icon" href="./assets/img/tablogo.png">
@@ -12,112 +11,129 @@
     </head>
 
     <body>
-        <div class="main">
-            <img src="./assets/img/logo.png" class="logo">
-                <a class="logo_text" href="index.html" target="_self">
-                    Jug Bug Games
-                </a>
-            </img>
-        
+        <main class="main">
+            <div class="brand">
+                <img src="./assets/img/logo.png" alt="Jug Bug Logo" class="logo">
+                <a class="logo_text" href="index.html" target="_self">Jug Bug</a>
+            </div>
+
             <div class="mytabs">
                 <input type="radio" id="tab_about" name="mytabs" checked="checked">
-                <label for="tab_about">About Us
-                    <img src="./assets/img/tab_button.png" class="tab_button"></img>
+                <label for="tab_about">
+                    <span>About Us</span>
+                    <img src="./assets/img/tab_button.png" alt="" class="tab_button" aria-hidden="true">
                 </label>
                 <div class="tab">
-                <h3 class="header">About Jug Bug</h3>
-                <p>Stupid ahh dev doing what he does best, just being himself.</p>
+                    <h3 class="header">About Jug Bug</h3>
+                    <p>Stupid ahh dev doing what he does best, just being himself.</p>
+                    <p class="muted_note">Building small games, desktop utilities, and web experiments.</p>
                 </div>
-            
+
                 <input type="radio" id="tab_projects" name="mytabs">
-                <label for="tab_projects">Projects
-                    <img src="./assets/img/tab_button.png" class="tab_button"></img>
+                <label for="tab_projects">
+                    <span>Projects</span>
+                    <img src="./assets/img/tab_button.png" alt="" class="tab_button" aria-hidden="true">
                 </label>
-                
-                <div class="tab">
-                <h3 class="header">Current Projects</h3>
+                <div class="tab" id="projects">
+                    <h3 class="header">Projects</h3>
 
-                <div class="indented_list1">Completed:
-                    <li class="indented_list2">Click ME
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/10TcDHGvFv8YjFgWNXV1eJe3vCGdW5nwv/view?usp=drive_link">
-                            Android Release
-                        </a>
-                    </li>
-                    <li class="indented_list2">Pursuit (formerly Project L)
-                        <br> 
-                        <a class="indented_list3" href="https://jug-bug.itch.io/pursuit">
-                            Itch.io Release
-                        </a>
-                    </li>
-                </div>
+                    <div class="filter_bar" role="tablist" aria-label="Project categories">
+                        <button type="button" class="filter_btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+                        <button type="button" class="filter_btn" role="tab" aria-selected="false" data-filter="apps">Apps &amp; Web</button>
+                        <button type="button" class="filter_btn" role="tab" aria-selected="false" data-filter="games">Games</button>
+                    </div>
 
-                <div class="indented_list1">In Progress:
-                     <li class="indented_list2">AcadZ</li>
-                     <li class="indented_list2">SlayM Lite
-                         <br>
-                         <a class="indented_list3" href="https://drive.google.com/file/d/15MIo00dOFubAkovSi3uboRduYJM059jy/view?usp=drive_link">
-                            DEMO 1 Version Android [0.1]
-                         </a>
-                    </li>
-                    
-                </div>
-                    
-                <div class="indented_list1">Discontinued:
-                    <li class="indented_list2">Aichmophobia</li>
-                    <li class="indented_list2">Dead Red</li>
-                    <li class="indented_list2">Forthleap</li>
-                    <li class="indented_list2">Project Cultivate</li>
-                    <li class="indented_list2">Project Destiny</li>
-                    <li class="indented_list2">Project H</li>
-                    <li class="indented_list2">Serendipity (formerly Summer Days)
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1ar0n5pLC1r8y9KTeEzMtKdACiVUlfIe_/view?usp=sharing">
-                            DEMO 1 Version [0.1]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/10ILede1Xf8XHL5skvjL9OTFlEKAg2AwH/view?usp=sharing">
-                            DEMO 2 Version Windows [0.12]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1ipI5DiqFMJtJ69Kl2ZvvsyvSPZxQKssi/view?usp=sharing">
-                            DEMO 2 Version Android [0.12]
-                        </a>
-                        <br>
-                    </li>
-                    <li class="indented_list2">SlayM
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1VSeDcQpw9Ieynubv94Dxi5V--t9qGbTv/view?usp=sharing">
-                            DEMO 1 Version [0.0.1]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1KlhHjjs6ogCkV_rC8DJM3Y8S5Z58Khcj/view?usp=sharing">
-                            DEMO 2 Version [0.0.12]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1aMRBDbPnTDyHFreNdg0LoQbedRa54RLr/view?usp=sharing">
-                            DEMO 3 Version [0.0.13]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1iPovvQ0W2TL81i2wRHJEdhy_qHQgN8cO/view?usp=drive_link">
-                            DEMO 3.1 Version (unstable, bad) [0.0.131]
-                        </a>
-                        <br>
-                        <a class="indented_list3" href="https://drive.google.com/file/d/1IngoWKD5DjVW2WhJFn554eRYy63xwdZB/view?usp=drive_link">
-                            DEMO 4 Version [0.0.14]
-                        </a>
-                </div>
-                </div>
+                    <!-- Apps & Websites -->
+                    <section class="project_category" data-category="apps">
+                        <h4 class="category_heading">[ APPS &amp; WEBSITES ]</h4>
+                        <ul class="project_list">
+                            <li class="project_item">
+                                <div class="project_name">
+                                    DropTray <span class="badge badge_live">RELEASED</span>
+                                </div>
+                                <div class="project_desc">
+                                    Lightweight Windows LAN utility for transferring files and clipboard text between your PC and phone over local Wi-Fi or hotspot.
+                                </div>
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://github.com/Ziwara/drop-tray" target="_blank" rel="noopener">GitHub Repo &amp; Releases</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
 
+                    <!-- Games -->
+                    <section class="project_category" data-category="games">
+                        <h4 class="category_heading">[ GAMES ]</h4>
+
+                        <div class="indented_list1">Completed:</div>
+                        <ul class="project_list">
+                            <li class="project_item">
+                                <div class="project_name">
+                                    Click ME <span class="badge badge_live">RELEASED</span>
+                                </div>
+                                <div class="project_desc">
+                                    Completed Android release by Jug Bug.
+                                </div>
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/10TcDHGvFv8YjFgWNXV1eJe3vCGdW5nwv/view?usp=drive_link" target="_blank" rel="noopener">Android Release</a>
+                                </div>
+                            </li>
+                            <li class="project_item">
+                                <div class="project_name">
+                                    Pursuit (formerly Project L) <span class="badge badge_live">RELEASED</span>
+                                </div>
+                                <div class="project_desc">
+                                    Completed game release available on itch.io.
+                                </div>
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://jug-bug.itch.io/pursuit" target="_blank" rel="noopener">Itch.io Release</a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="indented_list1">In Progress:</div>
+                        <ul class="project_list">
+                            <li class="indented_list2">AcadZ</li>
+                            <li class="indented_list2">
+                                SlayM Lite
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/15MIo00dOFubAkovSi3uboRduYJM059jy/view?usp=drive_link" target="_blank" rel="noopener">DEMO 1 Version Android [0.1]</a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="indented_list1">Discontinued:</div>
+                        <ul class="project_list">
+                            <li class="indented_list2">Aichmophobia</li>
+                            <li class="indented_list2">Dead Red</li>
+                            <li class="indented_list2">Forthleap</li>
+                            <li class="indented_list2">Project Cultivate</li>
+                            <li class="indented_list2">Project Destiny</li>
+                            <li class="indented_list2">Project H</li>
+                            <li class="indented_list2">
+                                Serendipity (formerly Summer Days)
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1ar0n5pLC1r8y9KTeEzMtKdACiVUlfIe_/view?usp=sharing" target="_blank" rel="noopener">DEMO 1 Version [0.1]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/10ILede1Xf8XHL5skvjL9OTFlEKAg2AwH/view?usp=sharing" target="_blank" rel="noopener">DEMO 2 Version Windows [0.12]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1ipI5DiqFMJtJ69Kl2ZvvsyvSPZxQKssi/view?usp=sharing" target="_blank" rel="noopener">DEMO 2 Version Android [0.12]</a>
+                                </div>
+                            </li>
+                            <li class="indented_list2">
+                                SlayM
+                                <div class="project_links">
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1VSeDcQpw9Ieynubv94Dxi5V--t9qGbTv/view?usp=sharing" target="_blank" rel="noopener">DEMO 1 Version [0.0.1]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1KlhHjjs6ogCkV_rC8DJM3Y8S5Z58Khcj/view?usp=sharing" target="_blank" rel="noopener">DEMO 2 Version [0.0.12]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1aMRBDbPnTDyHFreNdg0LoQbedRa54RLr/view?usp=sharing" target="_blank" rel="noopener">DEMO 3 Version [0.0.13]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1iPovvQ0W2TL81i2wRHJEdhy_qHQgN8cO/view?usp=drive_link" target="_blank" rel="noopener">DEMO 3.1 Version (unstable, bad) [0.0.131]</a>
+                                    <a class="indented_list3" href="https://drive.google.com/file/d/1IngoWKD5DjVW2WhJFn554eRYy63xwdZB/view?usp=drive_link" target="_blank" rel="noopener">DEMO 4 Version [0.0.14]</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
                 </div>
-            
             </div>
-    <script src="./assets/scripts/main.js" type="module"></script>></script>
-    <script type="module">
-        import{ projectButton_pressed } from './assets/scripts/main.js';
-        if (projectButton_pressed) {
-            console.log("yeah")
-        }
-    </script>
+        </main>
+
+        <script type="module" src="./assets/scripts/main.js"></script>
     </body>
 </html>

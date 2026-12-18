@@ -6,193 +6,263 @@
 @keyframes fadeIn {
     0% { opacity: 0; }
     100% { opacity: 1; }
-}  
+}
+
+* {
+    box-sizing: border-box;
+}
 
 body {
-    animation: fadeIn 3s;
+    animation: fadeIn 1.2s ease-out;
     background-color: #181818;
     margin: 0;
-    padding: 0;
-    font-family: "custom_font";
-    overflow: hidden
-    transform: translate(0%, 0%);
+    padding: 16px;
+    font-family: "custom_font", monospace;
+    color: white;
+    min-height: 100vh;
 }
 
 .main {
-    align-items: center;
-    position: relative;
-    min-height: 100vh;
+    min-height: calc(100vh - 32px);
     display: flex;
-    justify-content: center;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    line-height: 1;
 }
 
 .logo {
-    width: 100%;
-    max-width: 128px;
-    margin-bottom: 20px;
-
-    transform: translate(0%, -20px);
+    width: 96px;
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    margin-bottom: -14px;
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
 }
 
 .logo_text {
+    position: relative;
+    z-index: 1;
     color: white;
-    font-family: "custom_font";
-    margin-bottom: 40px;
-    z-index: 60;
+    text-decoration: none;
+    font-size: 20px;
+}
 
-    transform: translate(0%, -115px);
+.logo_text:hover {
+    color: aqua;
 }
 
 .mytabs {
     display: flex;
     flex-wrap: wrap;
-    margin: auto;
-
+    justify-content: center;
     width: 100%;
-    max-width: 525px;
-
-    height: 100%;
-    max-height: 400px;
-
-    transform: translate(0%, -100px);
-
-    margin: 0 auto 20px auto;
+    max-width: 580px;
+    gap: 8px 6px;
 }
+
 .mytabs input[type="radio"] {
     display: none;
 }
-.mytabs label {
-    transform: translate(172px, 0%);
-    background: transparent;
-    
-    text-align: center;
 
+.mytabs label {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 128px;
     height: 32px;
-
     cursor: pointer;
-
     font-weight: bold;
-    z-index: 1;
+    overflow: hidden;
 }
 
 .tab_button {
     position: absolute;
-    max-width: 128px;
-    max-height: 32px;
-    transform: translate(-80%, 0%);
-    z-index: -1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    image-rendering: pixelated;
+    pointer-events: none;
+}
+
+.mytabs label span {
+    position: relative;
+    z-index: 2;
+    font-size: 13px;
+    color: #181818;
+}
+
+.mytabs input[type="radio"]:checked + label .tab_button {
+    filter: brightness(0.65);
+}
+
+.mytabs label:hover .tab_button {
+    filter: brightness(0.85);
 }
 
 .mytabs .tab {
     width: 100%;
-    max-width: 100%;
-
-    height: 400px;
-    max-height: 400px;
-
+    height: 440px;
     padding: 20px;
-    background: transparent;
-
+    background: #181818;
     color: white;
-
-    outline: solid;
-    outline-color: white;
-    outline-width: 2px;
-
-    overflow-y: scroll;
-
+    outline: 2px solid white;
+    overflow-y: auto;
     order: 1;
     display: none;
-}
-
-.header {
-    margin-top: 0%;
-}
-
-.indented_list1 {
-    margin-top: 2.5%;
-    margin-left: 10%;
-    font-size: 20px;
-}
-.indented_list2 {
-    margin-top: 2.5%;
-    margin-left: 10%;
-    font-size: 16px;
-
-}
-.indented_list3 {
-    margin-top: 2.5%;
-    margin-left: 10%;
-    font-size: 14px;
-    color: aqua;
-}
-
-.mytabs .tab h2 {
-    font-size: 3em;
 }
 
 .mytabs input[type='radio']:checked + label + .tab {
     display: block;
 }
 
-.mytabs input[type="radio"]:checked + label {
-    filter: brightness(0.65);
+.header {
+    margin: 0 0 12px 0;
+    font-size: 20px;
 }
 
-.logo_text:hover {filter: brightness(0.8);}
-.mytabs label:hover {filter: brightness(0.8);}
+.muted_note {
+    color: #b8b8b8;
+    font-size: 13px;
+}
 
-/* Responsive Styles */
-@media (max-width: 768px) {
-    .logo {
-        transform: translate(0%, -60px);
-    }
+.filter_bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
 
-    .logo_text {
-        transform: translate(0%, -154px);
-    }
+.filter_btn {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 5px 10px;
+    font-family: "custom_font", monospace;
+    font-size: 12px;
+    cursor: pointer;
+}
 
-    .mytabs {
-        width: 80%;
-        transform: translate(0%, -100px);
+.filter_btn:hover {
+    border-color: aqua;
+    color: aqua;
+}
+
+.filter_btn.is-active {
+    background: white;
+    color: #181818;
+}
+
+.project_category {
+    margin-bottom: 22px;
+}
+
+.project_category[hidden] {
+    display: none;
+}
+
+.category_heading {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    color: aqua;
+    border-bottom: 1px solid #3a3a3a;
+    padding-bottom: 6px;
+}
+
+.project_list {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 14px 0;
+}
+
+.project_item {
+    border: 2px solid #3a3a3a;
+    background: #181818;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.project_item:hover {
+    border-color: white;
+}
+
+.project_name {
+    font-size: 15px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.project_desc {
+    font-size: 12px;
+    color: #d0d0d0;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    border: 1px solid aqua;
+    color: aqua;
+}
+
+.indented_list1 {
+    margin-top: 12px;
+    font-size: 15px;
+    color: white;
+}
+
+.indented_list2 {
+    margin: 8px 0 8px 14px;
+    font-size: 13px;
+}
+
+.project_links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.indented_list3 {
+    margin-left: 10px;
+    font-size: 12px;
+    color: aqua;
+    text-decoration: none;
+}
+
+.indented_list3:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .mytabs .tab {
+        height: auto;
+        max-height: 68vh;
+        padding: 14px;
     }
 
     .mytabs label {
-        transform: translate(0%, 0%);
-        width: 100%;
-        height: 40px;
-        margin-bottom: 10px;
-    }
-
-    .tab_button {
-        transform: translate(-80%, 0%);
-    }
-
-    .mytabs .tab {
-        height: auto;
-        max-height: none;
-        padding: 15px;
-    }
-
-    .header {
-        font-size: 1.5rem;
-    }
-
-    .indented_list1, .indented_list2, .indented_list3 {
-        margin-left: 5%;
-    }
-
-    .indented_list1 {
-        font-size: 1rem;
+        width: 112px;
+        height: 30px;
     }
 
     .indented_list2 {
-        font-size: 0.9rem;
-    }
-
-    .indented_list3 {
-        font-size: 0.8rem;
+        margin-left: 8px;
     }
 }
