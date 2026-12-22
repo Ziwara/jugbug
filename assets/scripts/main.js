@@ -63,6 +63,51 @@ function initJugBugUi() {
         const activeBtn = filterBtns.find((b) => b.classList.contains('is-active'));
         applyFilter(activeBtn?.dataset.filter || 'all');
     }
+
+    const sortYearBtn = document.getElementById('sort_year_btn');
+    const sortStates = ['none', 'desc', 'asc'];
+    const sortLabels = {
+        none: 'Year: Default',
+        desc: 'Year: Newest',
+        asc: 'Year: Oldest'
+    };
+
+    document.querySelectorAll('.project_list').forEach((list) => {
+        Array.from(list.children).forEach((el, idx) => {
+            el.dataset.origIndex = String(idx);
+        });
+    });
+
+    function applyYearSort(mode) {
+        document.querySelectorAll('.project_list').forEach((list) => {
+            const items = Array.from(list.children);
+            items.sort((a, b) => {
+                if (mode === 'none') {
+                    return Number(a.dataset.origIndex) - Number(b.dataset.origIndex);
+                }
+                const ya = Number(a.dataset.year) || 0;
+                const yb = Number(b.dataset.year) || 0;
+                return mode === 'desc' ? yb - ya : ya - yb;
+            });
+            items.forEach((item) => list.appendChild(item));
+        });
+
+        if (sortYearBtn) {
+            sortYearBtn.dataset.sort = mode;
+            sortYearBtn.textContent = sortLabels[mode];
+            sortYearBtn.classList.toggle('is-active', mode !== 'none');
+            sortYearBtn.setAttribute('aria-pressed', String(mode !== 'none'));
+        }
+    }
+
+    if (sortYearBtn && !sortYearBtn.dataset.bound) {
+        sortYearBtn.dataset.bound = '1';
+        sortYearBtn.addEventListener('click', () => {
+            const current = sortYearBtn.dataset.sort || 'none';
+            const next = sortStates[(sortStates.indexOf(current) + 1) % sortStates.length];
+            applyYearSort(next);
+        });
+    }
 }
 
 if (document.readyState === 'loading') {
