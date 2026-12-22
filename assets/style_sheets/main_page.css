@@ -143,6 +143,7 @@ body {
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 18px;
+    align-items: center;
 }
 
 .filter_btn,
@@ -162,18 +163,10 @@ body {
     color: aqua;
 }
 
-.filter_btn.is-active {
-    background: white;
-    color: #181818;
-}
-
-.sort_btn {
-    margin-left: auto;
-}
-
+.filter_btn.is-active,
 .sort_btn.is-active {
-    background: aqua;
-    border-color: aqua;
+    background: white;
+    border-color: white;
     color: #181818;
 }
 
