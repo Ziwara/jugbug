@@ -41,13 +41,14 @@
                         <button type="button" class="filter_btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
                         <button type="button" class="filter_btn" role="tab" aria-selected="false" data-filter="apps">Apps &amp; Web</button>
                         <button type="button" class="filter_btn" role="tab" aria-selected="false" data-filter="games">Games</button>
+                        <button type="button" class="sort_btn" id="sort_year_btn" data-sort="none" aria-pressed="false">Year: Default</button>
                     </div>
 
                     <!-- Apps & Websites -->
                     <section class="project_category" data-category="apps">
                         <h4 class="category_heading">[ APPS &amp; WEBSITES ]</h4>
                         <ul class="project_list">
-                            <li class="project_item">
+                            <li class="project_item" data-year="2026">
                                 <div class="project_body">
                                     <div class="project_name">
                                         DropTray <span class="badge badge_live">RELEASED</span>
@@ -59,6 +60,7 @@
                                         <a class="indented_list3" href="https://github.com/Ziwara/drop-tray" target="_blank" rel="noopener">GitHub Repo &amp; Releases</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2026</span>
                             </li>
                         </ul>
                     </section>
@@ -69,7 +71,7 @@
 
                         <div class="indented_list1">Completed:</div>
                         <ul class="project_list">
-                            <li class="project_item">
+                            <li class="project_item" data-year="2020">
                                 <div class="project_body">
                                     <div class="project_name">
                                         Click ME <span class="badge badge_live">RELEASED</span>
@@ -81,8 +83,9 @@
                                         <a class="indented_list3" href="https://drive.google.com/file/d/10TcDHGvFv8YjFgWNXV1eJe3vCGdW5nwv/view?usp=drive_link" target="_blank" rel="noopener">Android Release</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2020</span>
                             </li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2024">
                                 <div class="project_body">
                                     <div class="project_name">
                                         Pursuit (formerly Project L) <span class="badge badge_live">RELEASED</span>
@@ -94,12 +97,13 @@
                                         <a class="indented_list3" href="https://jug-bug.itch.io/pursuit" target="_blank" rel="noopener">itch.io Release</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2024</span>
                             </li>
                         </ul>
 
                         <div class="indented_list1">In Progress:</div>
                         <ul class="project_list">
-                            <li class="project_item">
+                            <li class="project_item" data-year="2025">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/acadz.png" alt="AcadZ" class="project_thumb" width="128" height="128">
                                 </div>
@@ -114,8 +118,9 @@
                                         <a class="indented_list3" href="https://jug-bug.itch.io/acadz" target="_blank" rel="noopener">itch.io Page (password = sexy)</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2025</span>
                             </li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2026">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/project-region.png" alt="Project Region" class="project_thumb" width="128" height="128">
                                 </div>
@@ -132,8 +137,9 @@
                                         <a class="indented_list3" href="https://drive.google.com/drive/folders/1NCpkOP3BVCuEC2YFRSG9vrDUGOtcdkBR?usp=drive_link" target="_blank" rel="noopener">Windows Releases</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2026</span>
                             </li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2025">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/slaym_lite.gif" alt="SlayM Lite preview" class="project_thumb" width="128" height="128">
                                 </div>
@@ -150,8 +156,9 @@
                                         <a class="indented_list3" href="https://drive.google.com/file/d/1BGytj26DwCiLH8BUDZFBKSmKPxEFFBQz/view?usp=drive_link" target="_blank" rel="noopener">DEMO 2 Version Windows [0.2]</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2025</span>
                             </li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2024">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/slaym.gif" alt="SlayM preview" class="project_thumb" width="128" height="128">
                                 </div>
@@ -170,14 +177,29 @@
                                         <a class="indented_list3" href="https://drive.google.com/file/d/1IngoWKD5DjVW2WhJFn554eRYy63xwdZB/view?usp=drive_link" target="_blank" rel="noopener">DEMO 4 Version [0.0.14]</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2024</span>
                             </li>
                         </ul>
 
                         <div class="indented_list1">Discontinued:</div>
                         <ul class="project_list">
-                            <li class="indented_list2">Aichmophobia</li>
-                            <li class="indented_list2">Dead Red</li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2021">
+                                <div class="project_body">
+                                    <div class="project_name">
+                                        Aichmophobia <span class="badge">DISCONTINUED</span>
+                                    </div>
+                                </div>
+                                <span class="project_year">2021</span>
+                            </li>
+                            <li class="project_item" data-year="2020">
+                                <div class="project_body">
+                                    <div class="project_name">
+                                        Dead Red <span class="badge">DISCONTINUED</span>
+                                    </div>
+                                </div>
+                                <span class="project_year">2020</span>
+                            </li>
+                            <li class="project_item" data-year="2022">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/forthleap.png" alt="Forthleap preview" class="project_thumb" width="128" height="128">
                                 </div>
@@ -192,11 +214,33 @@
                                         <a class="indented_list3" href="https://jug-bug.itch.io/forthleap" target="_blank" rel="noopener">itch.io Page</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2022</span>
                             </li>
-                            <li class="indented_list2">Project Cultivate</li>
-                            <li class="indented_list2">Project Destiny</li>
-                            <li class="indented_list2">Project H</li>
-                            <li class="project_item">
+                            <li class="project_item" data-year="2023">
+                                <div class="project_body">
+                                    <div class="project_name">
+                                        Project Cultivate <span class="badge">DISCONTINUED</span>
+                                    </div>
+                                </div>
+                                <span class="project_year">2023</span>
+                            </li>
+                            <li class="project_item" data-year="2023">
+                                <div class="project_body">
+                                    <div class="project_name">
+                                        Project Destiny <span class="badge">DISCONTINUED</span>
+                                    </div>
+                                </div>
+                                <span class="project_year">2023</span>
+                            </li>
+                            <li class="project_item" data-year="2022">
+                                <div class="project_body">
+                                    <div class="project_name">
+                                        Project H <span class="badge">DISCONTINUED</span>
+                                    </div>
+                                </div>
+                                <span class="project_year">2022</span>
+                            </li>
+                            <li class="project_item" data-year="2024">
                                 <div class="project_media">
                                     <img src="./assets/img/game_imgs/serendipity.png" alt="Serendipity preview" class="project_thumb" width="128" height="128">
                                 </div>
@@ -213,6 +257,7 @@
                                         <a class="indented_list3" href="https://drive.google.com/file/d/1ipI5DiqFMJtJ69Kl2ZvvsyvSPZxQKssi/view?usp=sharing" target="_blank" rel="noopener">DEMO 2 Version Android [0.12]</a>
                                     </div>
                                 </div>
+                                <span class="project_year">2024</span>
                             </li>
                         </ul>
                     </section>
