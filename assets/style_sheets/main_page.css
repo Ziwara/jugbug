@@ -266,3 +266,55 @@ body {
         margin-left: 8px;
     }
 }
+
+.project_item {
+    border: 2px solid #3a3a3a;
+    background: #181818;
+    padding: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.project_item:hover {
+    border-color: white;
+}
+
+.project_body {
+    flex: 1;
+    min-width: 0;
+}
+
+.project_media {
+    flex-shrink: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.project_media_pair {
+    flex-direction: row;
+}
+
+.project_thumb {
+    width: 128px;
+    height: 128px;
+    min-width: 128px;
+    min-height: 128px;
+    max-width: 128px;
+    max-height: 128px;
+    object-fit: cover;
+    border: 1px solid #3a3a3a;
+    image-rendering: pixelated;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .project_item {
+        flex-direction: column;
+    }
+
+    .project_media_pair {
+        flex-wrap: wrap;
+    }
+}
