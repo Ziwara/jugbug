@@ -145,7 +145,8 @@ body {
     margin-bottom: 18px;
 }
 
-.filter_btn {
+.filter_btn,
+.sort_btn {
     background: transparent;
     color: white;
     border: 2px solid white;
@@ -155,13 +156,24 @@ body {
     cursor: pointer;
 }
 
-.filter_btn:hover {
+.filter_btn:hover,
+.sort_btn:hover {
     border-color: aqua;
     color: aqua;
 }
 
 .filter_btn.is-active {
     background: white;
+    color: #181818;
+}
+
+.sort_btn {
+    margin-left: auto;
+}
+
+.sort_btn.is-active {
+    background: aqua;
+    border-color: aqua;
     color: #181818;
 }
 
@@ -188,14 +200,59 @@ body {
 }
 
 .project_item {
+    position: relative;
     border: 2px solid #3a3a3a;
     background: #181818;
     padding: 12px;
+    padding-bottom: 24px;
     margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 14px;
+    align-items: flex-start;
 }
 
 .project_item:hover {
     border-color: white;
+}
+
+.project_body {
+    flex: 1;
+    min-width: 0;
+}
+
+.project_media {
+    flex-shrink: 0;
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.project_media_pair {
+    flex-direction: row;
+}
+
+.project_thumb {
+    width: 128px;
+    height: 128px;
+    min-width: 128px;
+    min-height: 128px;
+    max-width: 128px;
+    max-height: 128px;
+    object-fit: cover;
+    border: 1px solid #3a3a3a;
+    image-rendering: pixelated;
+    display: block;
+}
+
+.project_year {
+    position: absolute;
+    right: 10px;
+    bottom: 6px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.75);
+    pointer-events: none;
 }
 
 .project_name {
@@ -262,40 +319,19 @@ body {
         height: 30px;
     }
 
-    .indented_list2 {
-        margin-left: 8px;
-    }
-}
-.project_item {
-    border: 2px solid #3a3a3a;
-    background: #181818;
-    padding: 12px;
-    margin-bottom: 10px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 14px;
-    align-items: flex-start;
-}
-
-.project_body {
-    flex: 1;
-    min-width: 0;
-}
-
-.project_media {
-    flex-shrink: 0;
-    margin-left: auto;
-    display: flex;
-    gap: 8px;
-}
-
-@media (max-width: 600px) {
     .project_item {
         flex-direction: column;
     }
 
     .project_media {
         margin-left: 0;
+    }
+
+    .project_media_pair {
+        flex-wrap: wrap;
+    }
+
+    .indented_list2 {
+        margin-left: 8px;
     }
 }
